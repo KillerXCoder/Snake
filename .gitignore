@@ -1,0 +1,11 @@
+bin/
+obj/
+.appdata/
+.dotnet/
+.localappdata/
+.vs/
+.vscode/
+*.user
+*.suo
+*.nupkg
+TestResults/
